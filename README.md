@@ -175,5 +175,6 @@ Kacha_App/
 
 - 如果你觉得对您有帮助，可以给我打赏一下，谢谢大佬的支持。（祝大佬天天开心）
 
-- <img width="1152" height="1152" alt="51419b9a177846a44251efa15d58c5c" src="https://github.com/user-attachments/assets/c8943b07-17b5-42a8-955e-4b83a0470bb5" />
+- <img width="1152" height="1152" alt="8d73374c688128dc0a4b693458da6e8" src="https://github.com/user-attachments/assets/fcf50be8-83cd-4310-b5fb-63d4f0b37765" />
+
 
